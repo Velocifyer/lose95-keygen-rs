@@ -32,3 +32,4 @@
 ## Future
   Add tests <br/>
   Improve documentation <br/>
+  Remove pointless checks <br/>

@@ -8,9 +8,9 @@
 #![allow(clippy::must_use_candidate, reason = "I dont know what `#must_use` means")]
 use lose95_keygen_rs::{gen_oem, gen_retail};
 use std::env;
+use eat::eat::eat;
 /*
-
-Copyright 2025 𝕍𝕖𝕝𝕠𝕔𝕚𝕗𝕪𝕖𝕣
+Copyright 2025,2026 𝕍𝕖𝕝𝕠𝕔𝕚𝕗𝕪𝕖𝕣
 
    Licensed under the Apache License, Version 2.0 (the "License");
    you may not use this file except in compliance with the License.
@@ -25,8 +25,7 @@ Copyright 2025 𝕍𝕖𝕝𝕠𝕔𝕚𝕗𝕪𝕖𝕣
    limitations under the License.
  */
 /*
-
-Copyright (c) 2025 𝕍𝕖𝕝𝕠𝕔𝕚𝕗𝕪𝕖𝕣
+Copyright (c) 2025,2026 𝕍𝕖𝕝𝕠𝕔𝕚𝕗𝕪𝕖𝕣
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the " Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
@@ -36,21 +35,18 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 */
 fn main() {
     let args: Vec<String> = env::args().collect();
-    let mut version = &String::from("0");
+    let mut version: u8 = 0;
     let mut print_selection = Some(255);
     if args.len() > 1 {
-        version = &args[1];
+        version = args[1].trim().parse().expect("8381374 version is not valid");
         if args.len() > 2 {
             print_selection = command_ifyer::what_to_execute(0, &args[2], &["Retail", "Oem"], true);
         }
     }
-    assert!(!(print_selection > Some(1) && print_selection != Some(255)), "170989488 command not avalible, consider updating");
-    if 0 != version.trim()
-        .parse().expect("8381374 version is not valid")
-    {
-        panic!("3781596 version not supported");
-    }
-    if print_selection == Some(255) || print_selection == Some(0) {
+    eat(args);
+    assert!(!(print_selection > Some(1) && print_selection != Some(255)), "170989488 This command is not avalible in this version of lose95-keygen-rs");
+    assert!(version == 0, "3781596 version not supported");
+    if print_selection == Some(0) || print_selection == Some(255) {
         if print_selection == Some(255) {
             print!("Retail key: ");
         }

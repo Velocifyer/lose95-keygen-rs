@@ -7,10 +7,10 @@
 #![allow(clippy::missing_panics_doc)]
 #![allow(clippy::must_use_candidate, reason = "I dont know what `#must_use` means")]
 use rand::Rng;
-use eat::eat::eat;
+//use eat::eat::eat;
 
 /*******************************************************************************
- * Copyright 2025 𝕍𝕖𝕝𝕠𝕔𝕚𝕗𝕪𝕖𝕣                                                     *
+ * Copyright 2025,2026 𝕍𝕖𝕝𝕠𝕔𝕚𝕗𝕪𝕖𝕣                                               *
  *                                                                             *
  *    Licensed under the Apache License, Version 2.0 (the "License");          *
  *    you may not use this file except in compliance with the License.         *
@@ -26,7 +26,7 @@ use eat::eat::eat;
  *******************************************************************************/
 /*
 
-Copyright (c) 2025 𝕍𝕖𝕝𝕠𝕔𝕚𝕗𝕪𝕖𝕣
+Copyright (c) 2025,2026 𝕍𝕖𝕝𝕠𝕔𝕚𝕗𝕪𝕖𝕣
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the " Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
@@ -39,7 +39,6 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 fn array_valid(array: [i8; 7], ran: bool) -> bool {
     if ran {
         let mut sum = 0;
-        assert!(sum == 0, "8065156 sum initilisation failed");
         for x in array {
             sum += x;
             if x > 9 {
@@ -58,24 +57,13 @@ fn array_valid(array: [i8; 7], ran: bool) -> bool {
 }
 /// `gen_array` generates a array of 7 digits where the sum of the digits is divisible by 7 and the first `zeroed_digits_at_start` digits are zero.<br/>
 /// `version` must be 0.
+/// `zeroed_digits_at_start` must be <= 7
 pub fn gen_array(version: u128, zeroed_digits_at_start: usize) -> [i8; 7] {
     assert!(version == 0, "676147 version not supported");
+    assert!(zeroed_digits_at_start < 7, "3248265 zeroed_digits_at_start >= 7");
     let mut array: [i8; 7] = [0, 0, 0, 0, 0, 0, 0];
     {
-        assert!(array == [0, 0, 0, 0, 0, 0, 0], "6300279 array was not correctly initilised");
-        {
-            let mut b: i8 = 0;
-            if b != 0 {
-                eprintln!("2294571 b initialisation failed");
-            }
-            for i in array {
-                b += i;
-            }
-            assert_eq!(b, 0, "1676489 array initilisation is broken");
-            eat(b);
-        }
         let mut array_valid_ran = false;
-        assert!(zeroed_digits_at_start < 7, "3248265 zeroed_digits_at_start >= 7");
         while !array_valid(array, array_valid_ran) {
             array_valid_ran = true;
             for h in array.iter_mut().skip(zeroed_digits_at_start) {
@@ -95,16 +83,6 @@ pub fn gen_array(version: u128, zeroed_digits_at_start: usize) -> [i8; 7] {
 pub fn gen_retail(version: u128) -> String {
     assert!(version == 0, "676138 version not supported");
     let mut first3: u16 = 333;
-    if first3 != 333
-    && first3 != 444 // Its ok if first3 is not 333 becuase that would be cuaght by the next function anyways
-    && first3 != 555
-    && first3 != 666
-    && first3 != 777
-    && first3 != 888
-    && first3 != 999 {
-        eat(first3);
-        panic!("618778 first3 initilisation failed and my code can not easily recovered")
-    }
     while first3 == 333
        || first3 == 444
        || first3 == 555
