@@ -33,3 +33,4 @@
   Add tests <br/>
   Improve documentation <br/>
   Remove pointless checks <br/>
+  Add options version and HELP to the CLI <br/>

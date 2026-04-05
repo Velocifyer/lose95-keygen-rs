@@ -33,29 +33,59 @@ The above copyright notice and this permission notice (including the next paragr
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 */
+
+// Velocifyer has permision to use this under the CC0 license
 fn main() {
+    const RETAIL: Option<usize> = Some(0);
+    const OEM: Option<usize> = Some(1);
+    const VERSION: Option<usize> = Some(2);
+    const HELP: Option<usize> = Some(3);
+    const ALL: Option<usize> = Some(255);
+    const PROGRAM_VERSION: &str = "Not a published version!";
     let args: Vec<String> = env::args().collect();
     let mut version: u8 = 0;
-    let mut print_selection = Some(255);
+    let mut command_selection = ALL;
     if args.len() > 1 {
         version = args[1].trim().parse().expect("8381374 version is not valid");
         if args.len() > 2 {
-            print_selection = command_ifyer::what_to_execute(0, &args[2], &["Retail", "Oem"], true);
+            command_selection = command_ifyer::what_to_execute(0, &args[2], &["Retail", "OEM", "version", "help"], true); //`all_is_255` must stay true to maintain backwards compatability,
+            if args[2] == "--version" || args[1] == "--version"{
+                command_selection = VERSION;
+            }
+            if args[2] == "--help" || args[1] == "--help"{
+                command_selection = HELP;
+            }
         }
     }
     eat(args);
-    assert!(!(print_selection > Some(1) && print_selection != Some(255)), "170989488 This command is not avalible in this version of lose95-keygen-rs");
+    assert!(!(command_selection > Some(4) && command_selection != Some(255)) && command_selection != None,
+        "170989488 This command is not avalible in this version of lose95-keygen-rs.");
     assert!(version == 0, "3781596 version not supported");
-    if print_selection == Some(0) || print_selection == Some(255) {
-        if print_selection == Some(255) {
+    if command_selection == RETAIL || command_selection == ALL {
+        if command_selection == ALL {
             print!("Retail key: ");
         }
         println!("{}", gen_retail(0));
     }
-    if print_selection == Some(1) || print_selection == Some(255) {
-        if print_selection == Some(255) {
+    if command_selection == OEM || command_selection == ALL {
+        if command_selection == ALL {
             print!("OEM key: ");
         }
         println!("{}", gen_oem(0));
+    }
+    if command_selection == VERSION {
+        println!("lose95-keygen-rs {PROGRAM_VERSION}");
+    }
+    if command_selection == HELP {
+        println!("lose95-keygen-rs {PROGRAM_VERSION}"                    );
+        println!("SYNTAX: 0 (command)"                                   );
+        println!("The following commands are avalible."                  );
+        println!("  Retail (aka 0):  Outputs a retail key."              );
+        println!("  OEM (aka 1):     Outputs a OEM key."                 );
+        println!("  ALL (aka 255):   Outputs a retail key and a OEM key.");
+        println!("  Version (aka 2): Outputs the version."               );
+        println!("  HELP (aka 3):    Outputs this text."                 );
+        println!("The behaviour with no arguments is undefined."         );
+        println!("OBVIOUSLY THIS SOFTWARE DOES NOT HAVE A WARRANTY AND I AM NOT RESPONSIBLE FOR YOUR USE OF IT!")
     }
 }
