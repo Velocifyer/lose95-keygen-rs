@@ -12,10 +12,18 @@ and AAAAAAA is 7 digits where the sum of them is divisible by 7 with no remainde
 > Check out the [Mailing lists](https://sr.ht/~velocifyer/lose95-keygen-rs/lists)
 
 ## Usage as executable
-Can be ran as a command in the syntax
-`lose95-keygen-rs version keys_printed`
-Version currently can only be `0` but in the future will be able to controll what format arguments will be taken in and what format stuff will be outputted in.
-Keys_printed defaults to 255(`all`) witch outputs all keys but if set to 0(`retail`) it only outputs the retail key and if it is 1(`OEM`) (case insensitive) it only outputs the oem key
+Can be ran as a command with the syntax:
+`lose95-keygen-rs {version} {command}`.
+Version currently must be `0`.
+
+The following commands are avalible.
+  Retail (aka 0):  Outputs a retail key.  
+  OEM (aka 1):     Outputs a OEM key.  
+  ALL (aka 255):   Outputs a retail key and a OEM key.  
+  Version (aka 2): Outputs the version.  
+  HELP (aka 3):    Outputs this text.  
+  
+The behaviour with no arguments is undefined.
 
 ## Usage as library
 Add
@@ -24,9 +32,10 @@ Add
 lose95-keygen-rs = "1.1.1"
 ```
 to your `Cargo.toml`.
-Use `gen_retail(0)` to generate a retail key as a String
-or `gen_oem(0)` to generate a OEM key as a String
-or `gen_array(0, zeroed_digits_at_start)` to generates a array of 7 digits where the sum of the digits is divisible by 7 with`zeroed_digits_at_start` digits of the start of the array that are 0
+
+Use `gen_retail(0)` to generate a retail key as a String.
+Use `gen_oem(0)` to generate a OEM key as a String.
+Use `gen_array(0, zeroed_digits_at_start)` to generates a array of 7 digits where the sum of the digits is divisible by 7 with`zeroed_digits_at_start` digits of the start of the array that are 0.
 
 ## Installation
   To install run `cargo install lose95-keygen-rs`.
@@ -37,3 +46,9 @@ or `gen_array(0, zeroed_digits_at_start)` to generates a array of 7 digits where
   Issues may be submited on [codeberg](https://codeberg.org/Velocifyer/lose95-keygen-rs/issues). Merge requests may be submitted on [codeberg](https://codeberg.org/Velocifyer/lose95-keygen-rs/pulls).
 ## Codeberg and Github
   This project is maintained on [codeberg](https://codeberg.org/Velocifyer/lose95-keygen-rs). A mirror is available on [github](https://github.com/Velocifyer/lose95-keygen-rs) but it is not as updated as codeberg. A diffrent mirror is avalible on [sourcehut](https://sr.ht/~velocifyer/lose95-keygen-rs/).
+
+## License and disclaimer
+  This software and its documentation is dual licensed MIT/EXPAT or Apache-2.0.
+  Velocifyer is allowed to use this under the CC0 license.
+  OBVIOUSLY THIS SOFTWARE DOES NOT HAVE A WARRANTY AND I AM NOT RESPONSIBLE FOR YOUR USE OF IT!
+  __lose95-keygen-rs and its documentation IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.__
