@@ -1,5 +1,5 @@
 # use with sequoia-git ( https://sequoia-pgp.gitlab.io/sequoia-git/user-manual/authenticating-commits.html ) (https://crates.io/crates/sequoia-git ).
-# I have not investigated sequoia-git for malware. I think it is malware free.
+# I have not investigated sequoia-git for malware. I think that it is malware free.
 version = 0
 commit_goodlist = []
 

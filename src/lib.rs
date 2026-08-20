@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0 OR MIT
+// 
+// Copyright 2025,2026 𝕍𝕖𝕝𝕠𝕔𝕚𝕗𝕪𝕖𝕣
 #![warn(clippy::pedantic)]
 #![allow(
     clippy::redundant_else,
@@ -6,36 +9,8 @@
 #![warn(clippy::cargo)]
 #![allow(clippy::missing_panics_doc)]
 #![allow(clippy::must_use_candidate, reason = "I dont know what `#must_use` means")]
-use rand::Rng;
-//use eat::eat::eat;
-
-/*******************************************************************************
- * Copyright 2025,2026 𝕍𝕖𝕝𝕠𝕔𝕚𝕗𝕪𝕖𝕣                                               *
- *                                                                             *
- *    Licensed under the Apache License, Version 2.0 (the "License");          *
- *    you may not use this file except in compliance with the License.         * // (unless otherwise specified)
- *    You may obtain a copy of the License in the file `LICENSE.APACHE or at'. *
- *                                                                             *
- *        https://www.apache.org/licenses/LICENSE-2.0                          *
- *                                                                             *
- *    Unless required by applicable law or agreed to in writing, software      *
- *    distributed under the License is distributed on an "AS IS" BASIS,        *
- *    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. *
- *    See the License for the specific language governing permissions and      *
- *    limitations under the License.                                           *
- *******************************************************************************/
-/*
-
-Copyright (c) 2025,2026 𝕍𝕖𝕝𝕠𝕔𝕚𝕗𝕪𝕖𝕣
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the " Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice (including the next paragraph) shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-*/
-
-// Velocifyer may use this software and its documentation under any license he wants, including the CC0 license and the BSD 0 clause license.
+#![allow(clippy::needless_return)]
+use rand::RngExt;
 
 // Open a issue if you need array_valid to be public
 fn array_valid(array: [i8; 7], ran: bool) -> bool {
@@ -73,7 +48,7 @@ pub fn gen_array(version: u128, zeroed_digits_at_start: usize) -> [i8; 7] {
             }
         }
     }
-    array
+    return array;
 }
 
 /// `gen_retail` generates a Losedows 95 retail key<br/>
