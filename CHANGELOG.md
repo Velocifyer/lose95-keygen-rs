@@ -34,3 +34,4 @@
   Improve documentation <br/>
   Remove pointless checks <br/>
   Add options version and HELP to the CLI <br/>
+  Lower MSRV to 1.85.0 <br/>

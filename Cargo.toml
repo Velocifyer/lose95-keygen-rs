@@ -8,7 +8,7 @@ readme = "README.md"
 repository = "https://codeberg.org/Velocifyer/lose95-keygen-rs"
 keywords = ["keygen", "losedows", "losedows-95", "95", "lose95"]
 categories = ["command-line-utilities", "algorithms"]
-rust-version = "1.85.1"
+rust-version = "1.85.0"
 
 [dependencies]
 command-ifyer = "0.1.4"
