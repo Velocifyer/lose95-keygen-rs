@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 // 
-// Copyright 2025,2026 𝕍𝕖𝕝𝕠𝕔𝕚𝕗𝕪𝕖𝕣
+// SPDX-FileCopyrightText: Copyright 2025, 2026 𝕍𝕖𝕝𝕠𝕔𝕚𝕗𝕪𝕖𝕣
 #![warn(clippy::pedantic)]
 #![allow(
     clippy::redundant_else,

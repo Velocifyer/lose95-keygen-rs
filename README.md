@@ -48,7 +48,13 @@ Use `gen_array(0, zeroed_digits_at_start)` to generates a array of 7 digits wher
   This project is maintained on [codeberg](https://codeberg.org/Velocifyer/lose95-keygen-rs). A mirror is available on [github](https://github.com/Velocifyer/lose95-keygen-rs) but it is not as updated as codeberg. A diffrent mirror is avalible on [sourcehut](https://sr.ht/~velocifyer/lose95-keygen-rs/).
 
 ## License and disclaimer
-  This software and its documentation is dual licensed MIT/EXPAT or Apache-2.0.
+  This software and its documentation is dual licensed MIT/EXPAT or Apache-2.0. Some files may also accept other licenses.
+  SPDX-License-Identifier: Apache-2.0 OR MIT
+  SPDX-FileCopyrightText: Copyright 2025, 2026 𝕍𝕖𝕝𝕠𝕔𝕚𝕗𝕪𝕖𝕣
   Velocifyer is allowed to use this under the CC0 license.
   OBVIOUSLY THIS SOFTWARE DOES NOT HAVE A WARRANTY AND I AM NOT RESPONSIBLE FOR YOUR USE OF IT!
+
+  Please see [the third party copyright notices](THIRD-PARTY.md).
+  
+  # IMPORTANT WARNING
   __lose95-keygen-rs and its documentation IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.__

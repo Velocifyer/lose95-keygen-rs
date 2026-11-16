@@ -1,0 +1,55 @@
+# cargo-tribute configuration; every field is optional, these are the defaults.
+
+# allowed licenses, also the OR preference order; "A WITH B" pairings work too.
+accepted = ["MIT", "Apache-2.0"]
+
+# include-dev = false           # also attribute dev-dependencies
+# include-build = false         # also attribute build-dependencies
+# skip-private = false          # skip path/git/non-crates.io dependencies
+# skip-proc-macros = false      # skip proc-macro crates (compile-time only)
+
+# crate names not to attribute -- first-party code on crates.io, which skip-private cannot
+# spot. a trailing `*` matches a prefix; the skipped crates' deps are still walked.
+# skip = ["mycorp-core", "mycorp-*"]
+
+# forwarded to `cargo metadata`, so a run and the --check that gates it see the same tree
+# without repeating the flags on both command lines:
+# features = ["gpu"]
+# all-features = false
+# no-default-features = false
+# filter-platform = ["x86_64-unknown-linux-gnu"]
+
+manifest = "THIRD-PARTY.md"
+licenses-dir = "LICENSES"
+notices-dir = "NOTICES"
+
+# what a run writes and --check gates: folders (default) for the three outputs
+# above, flat for one all-in-one THIRD-PARTY-NOTICES file, or both:
+layout = "both"
+flat-file = "THIRD-PARTY-NOTICES"
+
+# override a crate's license (missing/wrong/non-SPDX):
+# [[clarify]]
+# name = "ring"
+# version = "0.17.8"
+# expression = "MIT AND ISC AND OpenSSL"
+
+# allow extra licenses for one crate only:
+# [[exception]]
+# name = "unicode-ident"
+# allow = ["Unicode-DFS-2016"]
+
+# attribute non-crate code (vendored C, bundled assets); `notes` is free text
+# reproduced in the notices file:
+# [[extra]]
+# name = "zlib (bundled in libz-sys)"
+# expression = "Zlib"
+# url = "https://zlib.net"
+# notes = """
+# Vendored under third_party/zlib; local patches: none.
+# """
+
+# local text for a LicenseRef-* id:
+# [[license-text]]
+# id = "LicenseRef-weird"
+# file = "licenses-extra/weird.txt"
