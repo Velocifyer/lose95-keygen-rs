@@ -1,10 +1,11 @@
 # This was originally just for licenses, but now it is to learn how CI works
+# Codeberg admins, if you think that this is a waste, please tell me. I will immediately turn this off.
 name: Everything
 on: [push, pull_request]
 
 jobs:
   tribute:
-    runs-on: codeberg-tiny
+    runs-on: codeberg-small
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -15,9 +16,12 @@ jobs:
           toolchain: stable
           components: clippy
 
+      - name: Install cargo binstall
+        run: cargo install cargo-binstall
+
       - name: Verify licenses
         run: |
-          cargo install cargo-tribute
+          cargo binstall cargo-tribute
           cargo tribute --locked --check
           
       - name: Complain
@@ -25,5 +29,5 @@ jobs:
 
       - name: Verify MSRV
         run: |
-          cargo install cargo-msrv
+          cargo binstall cargo-msrv
           cargo msrv verify
