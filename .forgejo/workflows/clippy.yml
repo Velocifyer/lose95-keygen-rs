@@ -12,6 +12,9 @@ jobs:
   clippy:
     runs-on: ubuntu-latest
     steps:
+      - name: Install C linker dependencies
+        run: apt-get update && apt-get install -y --no-install-recommends libc6-dev
+        
       - name: Checkout code
         uses: actions/checkout@v4
 
