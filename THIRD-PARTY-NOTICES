@@ -79,7 +79,7 @@ License: MIT  (upstream declares: MIT OR Apache-2.0 OR LGPL-2.1-or-later)
 License text: see Part II -- MIT
 
 --------------------------------------------------------------------------------
-rand 0.10.3
+rand 0.10.4
 --------------------------------------------------------------------------------
 Source:  https://github.com/rust-random/rand
 License: MIT  (upstream declares: MIT OR Apache-2.0)

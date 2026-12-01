@@ -13,6 +13,6 @@ Text: [`LICENSES/MIT.txt`](LICENSES/MIT.txt)
 - [getrandom 0.4.3](https://github.com/rust-random/getrandom) -- `MIT OR Apache-2.0` -- Copyright (c) 2014 The Rust Project Developers; Copyright (c) 2018-2026 The rust-random Project Developers
 - [libc 0.2.191](https://github.com/rust-lang/libc) -- `MIT OR Apache-2.0` -- Copyright (c) The Rust Project Developers
 - [r-efi 6.0.0](https://github.com/r-efi/r-efi) -- `MIT OR Apache-2.0 OR LGPL-2.1-or-later`
-- [rand 0.10.3](https://github.com/rust-random/rand) -- `MIT OR Apache-2.0` -- Copyright (c) 2014 The Rust Project Developers; Copyright 2018 Developers of the Rand project; Copyrights in the Rand project are retained by their contributors. No
+- [rand 0.10.4](https://github.com/rust-random/rand) -- `MIT OR Apache-2.0` -- Copyright (c) 2014 The Rust Project Developers; Copyright 2018 Developers of the Rand project; Copyrights in the Rand project are retained by their contributors. No
 - [rand_core 0.10.1](https://github.com/rust-random/rand_core) -- `MIT OR Apache-2.0` -- Copyright (c) 2018-2026 The Rand Project Developers; Copyrights in the Rand project are retained by their contributors. No
 
