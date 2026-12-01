@@ -43,9 +43,9 @@ Use `gen_array(0, zeroed_digits_at_start)` to generates a array of 7 digits wher
   If that fails make sure you have cargo installed by running `cargo --version` and that your rust version is ≥ `1.85.1` by running `rustc -Vv`.
 
 ## Issues and patches
-  Issues may be submited on [codeberg](https://codeberg.org/Velocifyer/lose95-keygen-rs/issues). Merge requests may be submitted on [codeberg](https://codeberg.org/Velocifyer/lose95-keygen-rs/pulls).
+  Bug reports and feature requests may be submited on [CodeFloe](https://codefloe.com/Velocifyer/lose95-keygen-rs/issues). Merge requests may be submitted on [CodeFloe](https://codefloe.com/Velocifyer/lose95-keygen-rs/pulls).
 ## Codeberg and Github
-  This project is maintained on [codeberg](https://codeberg.org/Velocifyer/lose95-keygen-rs). A mirror is available on [github](https://github.com/Velocifyer/lose95-keygen-rs) but it is not as updated as codeberg. A diffrent mirror is avalible on [sourcehut](https://sr.ht/~velocifyer/lose95-keygen-rs/).
+  This project is maintained on [CodeFloe](https://codefloe.com/Velocifyer/lose95-keygen-rs/). A mirror is available on [codeberg](https://codeberg.org/Velocifyer/lose95-keygen-rs), [github](https://github.com/Velocifyer/lose95-keygen-rs), and [sourcehut](https://sr.ht/~velocifyer/lose95-keygen-rs/).
 
 ## License and disclaimer
   This software and its documentation is dual licensed MIT/EXPAT or Apache-2.0. Some files may also accept other licenses.
