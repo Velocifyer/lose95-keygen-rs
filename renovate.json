@@ -1,0 +1,14 @@
+{
+	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
+	"schedule": ["after 08:00 and before 10:00 on saturday"],
+	"timezone": "America/New_York",
+	"minimumReleaseAge": "3 days",
+	"internalChecksFilter": "strict",
+	"fetchChangeLogs": "pr",
+	"packageRules": [
+	  {
+		"groupName": "Weekly dependency updates",
+		"matchUpdateTypes": ["minor", "patch", "digest", "pin"]
+	  }
+	]
+  }
