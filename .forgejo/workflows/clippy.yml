@@ -16,7 +16,7 @@ jobs:
         run: apt-get update && apt-get install -y --no-install-recommends libc6-dev
         
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Install Rust toolchain
         uses: https://github.com/dtolnay/rust-toolchain@stable
