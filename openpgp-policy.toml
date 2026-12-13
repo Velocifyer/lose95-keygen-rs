@@ -6,6 +6,22 @@
 version = 0
 commit_goodlist = []
 
+[authorization.Renovate]
+sign_commit = true
+keyring = """
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+Comment: 49AE 71B7 05F5 5CFB D713  008C 2F90 D67C CAE6 34B1
+Comment: Renovate Bot <renovate@codefloe.com>
+
+xjMEaxbfQhYJKwYBBAHaRw8BAQdAkLfd4N83cedsvkD6LngIUQuKUuLaDViJLvGU
+CpJ1bCvNJFJlbm92YXRlIEJvdCA8cmVub3ZhdGVAY29kZWZsb2UuY29tPsKTBBMW
+CgA7FiEESa5xtwX1XPvXEwCML5DWfMrmNLEFAmsW30ICGwMFCwkIBwICIgIGFQoJ
+CAsCBBYCAwECHgcCF4AACgkQL5DWfMrmNLGIzwEA50hGjD7C3RuwrOGmSQ5LlLt+
+nD7NHBRuEdGdwnaZ+VIA/23OtQ0oVYV5ZCutJ3nMgM7idkQVQn5bUHTfttE6mpwM
+=/6Kq
+-----END PGP PUBLIC KEY BLOCK-----
+"""
+
 [authorization.Velocifyer]
 sign_commit = true
 sign_tag = true
