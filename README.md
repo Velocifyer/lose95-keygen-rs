@@ -49,9 +49,13 @@ Use `gen_array(0, zeroed_digits_at_start)` to generates a array of 7 digits wher
 
 ## License and disclaimer
   This software and its documentation is dual licensed MIT/EXPAT or Apache-2.0. Some files may also accept other licenses.
+
   SPDX-License-Identifier: Apache-2.0 OR MIT
+
   SPDX-FileCopyrightText: Copyright 2025, 2026 𝕍𝕖𝕝𝕠𝕔𝕚𝕗𝕪𝕖𝕣
+
   Velocifyer is allowed to use this under the CC0 license.
+  
   OBVIOUSLY THIS SOFTWARE DOES NOT HAVE A WARRANTY AND I AM NOT RESPONSIBLE FOR YOUR USE OF IT!
 
   Please see [the third party copyright notices](THIRD-PARTY.md).
