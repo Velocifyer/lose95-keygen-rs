@@ -8,7 +8,14 @@
 	"packageRules": [
 	  {
 		"groupName": "Weekly dependency updates",
-		"matchUpdateTypes": ["minor", "patch", "digest", "pin"]
+		"matchUpdateTypes": ["minor", "patch", "digest", "pin"],
+		"automerge": false
 	  }
-	]
-  }
+	],
+	"lockFileMaintenance": { 
+		"automerge": false,
+	 	"groupName": "Weekly dependency updates",
+		"schedule": ["after 08:00 and before 10:00 on saturday"]
+	},
+	"automerge": false
+}
